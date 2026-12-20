@@ -221,4 +221,20 @@ header {
 }
 
 
-/* ---------------- Features  */
+/* ---------------- main --------------------------- */
+
+section {
+  max-width: 1200px;
+  width: 100%;
+  padding: 96px 0;
+}
+
+.narrow__row {
+  max-width: 1028px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* --------------- Features --------------------- */
