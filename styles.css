@@ -1,14 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
 /*-------- Page setup default ---------------------------------- */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Inter", sans-serif;
-    color: #243e63;
-    
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  color: #243e63;
 }
 html {
   scroll-behavior: smooth;
@@ -23,6 +21,10 @@ a {
   text-decoration: none;
 }
 
+img {
+  width: 100%;
+}
+
 /*----- NAV ------------- */
 
 .row {
@@ -32,33 +34,36 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 32px;
+  padding:  32px 0;
 }
 
 .nav__row {
   width: 100%;
 }
 
-
+.purple {
+  color: #6415ff;
+}
 /*-------------- LOGO ------------------------------------------- */
-
 
 .logo {
   display: flex;
   align-items: center;
+  margin: 8px 0;
+  padding-bottom: 4px;
 }
 
 .logo__name {
   margin-left: 12px;
   padding-bottom: 2px;
   font-size: 24px;
-  cursor:default;
+  font-weight: 900;
+  cursor: default;
 }
 
 .logo__img {
   width: 40px;
 }
-
 
 /*-------------- Links ------------------------------------------ */
 
@@ -69,7 +74,8 @@ a {
 }
 
 .nav__link {
-  margin:0 24px;
+  margin: 0 24px;
+  font-weight: 600;
   padding-top: 4px;
   position: relative;
   text-underline-offset: 5px;
@@ -91,7 +97,8 @@ a {
 
 /*------------ Link animations --------------------- */
 
-.nav__link:not(.nav__link--primary)::after { /* start conditions for hover */
+.nav__link:not(.nav__link--primary)::after {
+  /* start conditions for hover */
   content: "";
   position: absolute;
   left: 0;
@@ -118,3 +125,97 @@ a {
   color: white;
 }
 
+/*-------- Landing -------------------------------- */
+header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 96px 0;
+}
+
+.landing__columb {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.landing__text {
+  width: 40%;
+
+}
+.landing__img {
+  max-width: 768px;
+}
+
+.landing__img--customers {
+  margin-top: 16xp;
+  padding-right: 128px;
+}
+
+.landing__heading {
+  font-size: 48px;
+  color: #1a202c;
+  line-height: 1.25;
+}
+
+
+/* -------- Paragragph ---------------------------- */
+.landing__para {
+  margin: 32px 0;
+  font-size: 18px;
+}
+
+
+/*---------- Email --------------------------------- */
+.header__email {
+  width: 100%;
+  max-width: 448px;
+  height: 68px;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.header__email--botton{ 
+  margin: 8px;
+  height: calc(100% - 16px);
+  border-radius: 500px;
+  width: 160px;
+  border: none;
+  background-color: #6415ff;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  z-index: 2;
+}
+
+.header__email--input {
+  width: 100%;
+  border-radius: 500px;
+  border: 2px solid rgb(229,231,235);
+  padding: 20px 192px 20px 32px;
+  font-size: 16px;
+  font-weight: 500;
+  position: absolute;
+  top:0;
+  bottom:0;
+  z-index: 1;
+}
+
+
+/* -----------Customers ---------------------------- */
+
+.customers__para {
+  font-size: 12px;
+  margin-top: 80px;
+  color: #a0aec0;
+  font-weight: 700;
+}
+
+.landing__img--customers {
+  margin-top: 16px;
+  max-width: 512px;
+  opacity: 0.5;
+}

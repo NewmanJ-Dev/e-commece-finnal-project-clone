@@ -14,7 +14,7 @@
           <img
             src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg"
             alt="logo"
-            class="logo__img"
+            class="img logo__img"
           />
           <h1 class="logo__name">Treact</h1>
         </div>
@@ -30,7 +30,6 @@
     </nav>
 
     <!------------ Landing content ----------------------------------------------------->
-    <section class="landing">
       <header>
         <div class="columb landing__columb">
           <div class="landing__text">
@@ -41,22 +40,29 @@
               Our templates are easy to setup, understand and customize. Fully
               modular components with a variety of pages and components.
             </p>
-            <input type="email" placeholder="Your E-mail Address" />
-            <button class="header__email--botton">Get Started</button>
+            <div class="header__email">
+              <input
+                type="email"
+                class="header__email--input"
+                placeholder="Your E-mail Address"
+              />
+              <button class="header__email--botton">Get Started</button>
+            </div>
             <p class="customers__para">OUR TRUSTED CUSTOMERS</p>
             <img
               src="./assets/customers-logo-strip.680ac7c2e8ae28161d2c.png"
               alt="customers-logos"
-              class="landing__img--customers"
+              class="img landing__img--customers"
             />
           </div>
-          <img
-            src="./assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg"
-            alt=""
-            class="landing__img"
-          />
+          <figure class="landing__img--wrapper">
+            <img
+              src="./assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg"
+              alt="woman at computer desk"
+              class="img landing__img"
+            />
+          </figure>
         </div>
       </header>
-    </section>
   </body>
 </html>
