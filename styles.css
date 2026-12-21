@@ -45,12 +45,12 @@ button {
   margin: 0 auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   padding-top: 32px;
 }
 
 .nav__row {
   width: 100%;
+  justify-content: space-between;
 }
 
 .purple {
@@ -348,11 +348,13 @@ section {
   );
 }
 .blue__gradiant--background {
-  background: linear-gradient( 135deg, rgb(76, 81, 191) 0%, rgb(102, 126, 234) 100% );
+  background: linear-gradient(
+    135deg,
+    rgb(76, 81, 191) 0%,
+    rgb(102, 126, 234) 100%
+  );
   color: #f7fafc;
 }
-
-
 
 .plan__cards {
   width: 100%;
@@ -364,7 +366,11 @@ section {
   width: calc(100% / 3);
   margin: 64px 32px 0 0;
   border-radius: 8px;
-  box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+  box-shadow:
+    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
+    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
+    rgba(0, 0, 0, 0.1) 0px 1px 3px 0px,
+    rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 }
 .plan__card--bar {
   height: 8px;
@@ -387,7 +393,7 @@ section {
   letter-spacing: 0.5px;
 }
 
-.plan__desc--stats{
+.plan__desc--stats {
   margin-top: 20px;
   font-weight: 500;
   color: #718096;
@@ -444,6 +450,61 @@ section {
 .invert__border {
   border-color: #667eea;
 }
+
+/* ---------- Outreach ---------------------------------------------------------------- */
+
+.row__box {
+  background-color: #6415ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 96px 32px;
+  width: 100%;
+  border-radius: 8px;
+  
+}
+
+.outreach__para {
+  color: #f7fafc;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+  z-index: 2;
+  width:50%;
+}
+.contact__us,
+.get__started {
+  padding: 20px 40px;  
+  font-size: 16px;
+  font-weight: 700;
+  margin: 1px;
+  line-height: 1.5;
+}
+
+.get__started {
+  background: #f56565;
+  margin-right: 32px;
+  box-shadow:
+    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
+    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
+    rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+}
+
+.contact__us {
+  border: 1px solid #a0aec0;
+  margin: 1px;
+}
+
+.outreach__button--wraper {
+  width: 45%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+
+
 
 /* ---------- Footer ------------------------------------------------------------------ */
 
